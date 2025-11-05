@@ -1,0 +1,37 @@
+{
+  "name": "stormtrooperapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "license": "AGPL-version-3.0",
+  "private": false,
+  "engines": {
+    "node": ">= 14.0.0",
+    "npm": ">= 6.0.0"
+  },
+  "homepage": "https://github.com/lucasvida/stormtrooperapi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasvida/stormtrooperapi.git"
+  },
+  "bugs": "https://github.com/lucasvida/stormtrooperapi/issues",
+  "keywords": [],
+  "author": {
+    "name": "Lucas Vida",
+    "email": "lucasvida@live.com",
+    "url": "https://github.com/lucasvida"
+  },
+  "contributors": [],
+  "scripts": {
+    "dev": "export DEBUG=livro_nodejs:* && nodemon /server/bin/www",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "config": "^4.1.1",
+    "debug": "^4.4.3",
+    "dnscache": "^1.0.2",
+    "express": "^5.1.0",
+    "mongoist": "^4.0.2"
+  }
+}
